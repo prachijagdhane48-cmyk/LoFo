@@ -1,0 +1,242 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Report Item | FindIt</title>
+
+    <link rel="stylesheet" href="css/style.css">
+
+</head>
+
+<body>
+
+<nav class="navbar">
+
+    <div class="logo">
+        Find<span>It</span>
+    </div>
+
+    <div class="nav-links">
+        <a href="index.html">Home</a>
+        <a href="browse.html">Browse</a>
+    </div>
+
+</nav>
+
+
+<main class="form-container">
+
+    <div class="form-header">
+
+        <div class="badge">Create a report</div>
+
+        <h1>Report an item</h1>
+
+        <p>
+            Give us enough information to help connect
+            your item with the right person.
+        </p>
+
+    </div>
+
+
+    <form id="reportForm" enctype="multipart/form-data">
+
+        <div class="form-section">
+
+            <h3>What happened?</h3>
+
+            <div class="type-buttons">
+
+                <button
+                    type="button"
+                    class="type-btn active"
+                    data-type="lost">
+                    I Lost It
+                </button>
+
+                <button
+                    type="button"
+                    class="type-btn"
+                    data-type="found">
+                    I Found It
+                </button>
+
+            </div>
+
+            <input
+                type="hidden"
+                id="type"
+                name="type"
+                value="lost">
+
+        </div>
+
+
+        <div class="form-grid">
+
+            <div class="form-group full">
+
+                <label>Item Name</label>
+
+                <input
+                    type="text"
+                    name="title"
+                    placeholder="e.g. Black iPhone 15"
+                    required>
+
+            </div>
+
+
+            <div class="form-group">
+
+                <label>Category</label>
+
+                <select name="category" required>
+
+                    <option value="">Select category</option>
+                    <option value="Electronics">Electronics</option>
+                    <option value="Wallet">Wallet</option>
+                    <option value="Keys">Keys</option>
+                    <option value="Documents">Documents</option>
+                    <option value="Bag">Bag</option>
+                    <option value="Jewellery">Jewellery</option>
+                    <option value="Clothing">Clothing</option>
+                    <option value="Other">Other</option>
+
+                </select>
+
+            </div>
+
+
+            <div class="form-group">
+
+                <label>Color</label>
+
+                <input
+                    type="text"
+                    name="color"
+                    placeholder="e.g. Black">
+
+            </div>
+
+
+            <div class="form-group">
+
+                <label>Location</label>
+
+                <input
+                    type="text"
+                    name="location"
+                    placeholder="e.g. College Library"
+                    required>
+
+            </div>
+
+
+            <div class="form-group">
+
+                <label>Date</label>
+
+                <input
+                    type="date"
+                    name="date"
+                    required>
+
+            </div>
+
+
+            <div class="form-group full">
+
+                <label>Description</label>
+
+                <textarea
+                    name="description"
+                    rows="5"
+                    placeholder="Describe unique details, marks, stickers, model number etc."
+                    required></textarea>
+
+            </div>
+
+
+            <div class="form-group full">
+
+                <label>Photo</label>
+
+                <div class="upload-box">
+
+                    <input
+                        type="file"
+                        id="image"
+                        name="image"
+                        accept="image/png,image/jpeg,image/webp">
+
+                    <div id="imagePreview">
+                        📷 Click to upload an image
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+
+        <div class="form-section">
+
+            <h3>Contact Information</h3>
+
+            <div class="form-grid">
+
+                <div class="form-group">
+
+                    <label>Your Name</label>
+
+                    <input
+                        type="text"
+                        name="contactName"
+                        required>
+
+                </div>
+
+
+                <div class="form-group">
+
+                    <label>Email</label>
+
+                    <input
+                        type="email"
+                        name="contactEmail"
+                        required>
+
+                </div>
+
+            </div>
+
+        </div>
+
+
+        <button
+            type="submit"
+            class="btn primary submit-btn">
+
+            Submit Report
+
+        </button>
+
+
+        <div id="message"></div>
+
+    </form>
+
+</main>
+
+
+<script src="js/report.js"></script>
+
+</body>
+</html>

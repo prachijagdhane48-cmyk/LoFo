@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta
+        name="viewport"
+        content="width=device-width, initial-scale=1.0">
+
+    <title>Browse Items | FindIt</title>
+
+    <link rel="stylesheet" href="css/style.css">
+
+</head>
+
+<body>
+
+<nav class="navbar">
+
+    <div class="logo">
+        Find<span>It</span>
+    </div>
+
+    <div class="nav-links">
+        <a href="index.html">Home</a>
+        <a href="report.html">Report Item</a>
+    </div>
+
+</nav>
+
+
+<main class="browse-container">
+
+    <div class="page-header">
+
+        <div>
+            <div class="badge">Community reports</div>
+
+            <h1>Find an item</h1>
+
+            <p>
+                Search through lost and found reports.
+            </p>
+        </div>
+
+        <a
+            href="report.html"
+            class="btn primary">
+            + Report Item
+        </a>
+
+    </div>
+
+
+    <div class="search-panel">
+
+        <input
+            type="text"
+            id="search"
+            placeholder="Search phone, wallet, library, black...">
+
+        <select id="typeFilter">
+
+            <option value="all">All Items</option>
+            <option value="lost">Lost Items</option>
+            <option value="found">Found Items</option>
+
+        </select>
+
+        <button
+            class="btn primary"
+            onclick="loadItems()">
+            Search
+        </button>
+
+    </div>
+
+
+    <div id="itemsGrid" class="items-grid"></div>
+
+</main>
+
+
+<script src="js/browse.js"></script>
+
+</body>
+</html>
